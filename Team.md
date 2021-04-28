@@ -42,7 +42,7 @@
 
 ### node & npm 버전 통일
 + Node v14.15.5
-+ NPM v6.14.11
++ NPM v7.9.0
 
 ### 변수 이름 - Camel-case
 + clientLogin
