@@ -24,7 +24,7 @@
 ### branch 이름 형식
 + feat/Num[마일스톤]/desc
   + feat/01/login
-  + design/02/feed
+  + feat/02/design/feed
 
 > Num: 마일스톤 번호
 
