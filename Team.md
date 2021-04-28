@@ -5,7 +5,7 @@
 # Team Rule
 ### 의사소통
 + 매일 아침 Stand up Meeting(10시)
-+ 진행 상황 보고(6시)
++ 진행 상황 보고(18시)
 + 매주 토요일 KPT 작성
 
 ### Issue 형식
