@@ -1,2 +1,3 @@
-[API Document](https://app.gitbook.com/@codestates-3/s/aurora/)
+[API Document](https://drive.google.com/file/d/1pww16ELGl7L2SE1dXezILM1BAISfLaOX/view?usp=sharing)
+
 
