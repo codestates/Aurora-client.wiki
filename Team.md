@@ -22,7 +22,9 @@
 > 3. [ ] todo3
 
 ### branch 이름 형식
-+ Num_Verb_desc
++ feat/Num[마일스톤]/desc
+ + feat/01/login
+ + design/02/feed
 
 > Num: 마일스톤 번호
 
