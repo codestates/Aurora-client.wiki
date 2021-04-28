@@ -22,7 +22,7 @@
 > 3. [ ] todo3
 
 ### branch 이름 형식
-+ Num/Verb/
++ Num_Verb_desc
 
 > Num: 마일스톤 번호
 
