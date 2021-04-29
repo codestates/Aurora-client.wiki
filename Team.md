@@ -27,11 +27,10 @@
 > 3. [ ] todo3
 
 ### branch 이름 형식
-+ feat/Num[마일스톤]/desc
-  + feat/01/login
-  + feat/02/design/feed
++ feat/desc
+  + feat/login
+  + feat/design/feed
 
-> Num: 마일스톤 번호
 
 ### Commit Message 규칙
 + type 파일명
