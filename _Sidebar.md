@@ -5,7 +5,6 @@ Team
 + [Meeting Log](https://github.com/codestates/Aurora-client/wiki/Meeting-Log)
 
 Project Strategies
-+ [Requirements](https://github.com/codestates/WISE-client/wiki/Requirements)
 + [Tech Stack](https://github.com/codestates/Aurora-client/wiki/Tech-Stack)
 + [Management](https://github.com/codestates/Aurora-client/wiki/Management)
 
