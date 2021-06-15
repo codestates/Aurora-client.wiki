@@ -12,4 +12,4 @@ Project Design
 + [DB schema](https://github.com/codestates/Aurora-client/wiki/DB-schema)
 + [API Docs](https://github.com/codestates/Aurora-client/wiki/API-Document)
 + [Prototype](https://github.com/codestates/Aurora-client/wiki/Prototype)
-+ [Work Flow](https://github.com/codestates/WISE-client/wiki/Work-Flow)
++ [Work Flow](https://github.com/codestates/Aurora-client/wiki/Work-Flow)
