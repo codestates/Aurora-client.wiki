@@ -1,0 +1,15 @@
+[Home](https://github.com/codestates/WISE-client/wiki)
+
+Team
++ [Team Rules](https://github.com/codestates/WISE-client/wiki/Team)
++ [Meeting Log](https://github.com/codestates/WISE-client/wiki/Meeting-Log)
+
+Project Strategies
++ [Requirements](https://github.com/codestates/WISE-client/wiki/Requirements)
++ [Tech Stack](https://github.com/codestates/WISE-client/wiki/Tech-Stack)
+
+Project Design
++ [DB schema](https://github.com/codestates/WISE-client/wiki/DB-schema)
++ [API Docs](https://github.com/codestates/WISE-client/wiki/API-Document)
++ [Prototype](https://github.com/codestates/WISE-client/wiki/UI-Design)
++ [Work Flow](https://github.com/codestates/WISE-client/wiki/Work-Flow)
