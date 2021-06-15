@@ -45,3 +45,6 @@
 
 ### 변수 이름 - Camel-case
 + clientLogin
+
+### 코드 스타일
++ JavaScript Standard Style
