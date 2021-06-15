@@ -6,7 +6,7 @@ Team
 
 Project Strategies
 + [Requirements](https://github.com/codestates/WISE-client/wiki/Requirements)
-+ [Tech Stack](https://github.com/codestates/WISE-client/wiki/Tech-Stack)
++ [Tech Stack](https://github.com/codestates/Aurora-client/wiki/Tech-Stack)
 
 Project Design
 + [DB schema](https://github.com/codestates/Aurora-client/wiki/DB-schema)
