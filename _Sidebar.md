@@ -10,6 +10,6 @@ Project Strategies
 
 Project Design
 + [DB schema](https://github.com/codestates/WISE-client/wiki/DB-schema)
-+ [API Docs](https://github.com/codestates/WISE-client/wiki/API-Document)
++ [API Docs](https://github.com/codestates/Aurora-client/wiki/API-Document)
 + [Prototype](https://github.com/codestates/WISE-client/wiki/UI-Design)
 + [Work Flow](https://github.com/codestates/WISE-client/wiki/Work-Flow)
