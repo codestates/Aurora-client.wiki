@@ -1,6 +1,6 @@
 <br/>
 
-### [Miro에서 더 선명하게 보기 ->](https://miro.com/app/board/o9J_lICww_M=/)
+### [Miro에서 더 선명하게 보기](https://miro.com/app/board/o9J_lICww_M=/)
 
 -----------------------
 
