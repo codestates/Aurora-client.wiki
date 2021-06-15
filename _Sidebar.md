@@ -2,7 +2,7 @@
 
 Team
 + [Team Rules](https://github.com/codestates/Aurora-client/wiki/Team)
-+ [Meeting Log](https://github.com/codestates/WISE-client/wiki/Meeting-Log)
++ [Meeting Log](https://github.com/codestates/Aurora-client/wiki/Meeting-Log)
 
 Project Strategies
 + [Requirements](https://github.com/codestates/WISE-client/wiki/Requirements)
