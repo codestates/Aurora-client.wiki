@@ -1,4 +1,4 @@
-[Home](https://github.com/codestates/WISE-client/wiki)
+[Home](https://github.com/codestates/aurora-client/wiki)
 
 Team
 + [Team Rules](https://github.com/codestates/WISE-client/wiki/Team)
